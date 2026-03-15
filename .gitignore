@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.env
+output/*.pdf
+output/log.txt
+applied_listings.json
+playwright-cookies.json
+.venv/
+venv/
